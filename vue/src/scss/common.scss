@@ -1,0 +1,50 @@
+.v-application {
+  .text--anchor {
+    color: var(--v-primary-base);
+    cursor: pointer;
+    font-weight: bold;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+  .theme--dark.v-btn:not(.v-btn--flat):not(.v-btn--text):not(.v-btn--outlined) {
+    background-color: initial;
+  }
+  .v-data-table {
+    thead {
+      .v-data-table__progress {
+        .v-progress-linear {
+          height: 0.5rem !important;
+        }
+      }
+    }
+    table {
+      tr {
+        td {
+          border-bottom: thin solid var(--v-secondary-base) !important;
+        }
+      }
+    }
+  }
+  .v-card--loading {
+    .v-card__progress {
+      .v-progress-linear {
+        height: 0.5rem !important;
+      }
+    }
+  }
+  .bottom-solid {
+    border-bottom: 1px solid var(--v-secondary-base);
+  }
+  .required {
+    label::after {
+      content: " *";
+      white-space: pre;
+      color: red;
+    }
+  }
+  .v-bottom-sheet.v-dialog.v-bottom-sheet--inset {
+    min-width: 650px;
+    width: 70%;
+  }
+}
